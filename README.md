@@ -5,8 +5,7 @@ Pardubice, Czech Republic 🇨🇿
 
 I turn Figma designs into responsive websites with custom layouts, scroll animations and interactive features — as frontend code or as a custom WordPress / Astro site.
 
-- 💼 Web developer in the marketing team of a Czech financial group
-- 🧑‍💻 Freelance client projects on [Upwork](https://www.upwork.com/freelancers/~01f906936cc5eb676d)
+- 🧑‍💻 Available for freelance projects on [Upwork](https://www.upwork.com/freelancers/~01f906936cc5eb676d)
 - 🌐 Languages: Ukrainian, Russian, Czech · written English
 
 ## 🛠 Tech stack
@@ -30,12 +29,14 @@ I turn Figma designs into responsive websites with custom layouts, scroll animat
 - **Astro, Three.js / WebGL** for performance-focused and interactive sites
 - **Integrations & launch:** REST APIs, forms, Ecomail, Cloudflare / DNS
 
-## ⭐ Selected client work
+## ⭐ Selected work
 
 | Project | What I did |
 | --- | --- |
+| [Viladomy Labská](https://viladomylabska.cz/) | Custom WordPress real estate website from Figma: interactive masterplan, ACF-editable content and my own plugin connecting newsletter sign-ups to Ecomail's API. |
+| [CFIG](https://cfigse.com/) | Main website of a Czech financial group: visual concept and Astro frontend, including a video-based hero with colours per business area and reversible transitions. |
+| [Tronexo](https://tronexo.com/) | Developed the original WordPress site; after the in-house team rebuilt it on Astro, set up Cloudflare / DNS and keep developing the Astro site with the team. |
 | [AM Email Marketing](https://alexmoulart.marketing/) | Frontend and a custom WordPress theme from Figma: scroll animations, an editable case-study builder and Gutenberg blocks. |
-| [Viladomy Labská](https://viladomylabska.cz/) | Custom WordPress real estate website: interactive masterplan, ACF-editable content and my own plugin connecting newsletter sign-ups to Ecomail's API. |
 
 ## 🎨 Live demos
 
@@ -58,6 +59,16 @@ I turn Figma designs into responsive websites with custom layouts, scroll animat
     <td width="50%" valign="top">
       <a href="https://maksymsurkov.github.io/creativethinker/"><img src="https://maksymsurkov.github.io/creativethinker/files/og-image.jpg" alt="Creative Thinker portfolio"></a>
       <b><a href="https://maksymsurkov.github.io/creativethinker/">Creative Thinker</a></b> — responsive designer portfolio from Figma with pop-ups.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://maksymsurkov.github.io/vika/"><img src="https://maksymsurkov.github.io/vika/files/og-image.jpg" alt="Viktoriia Boiko real estate website"></a>
+      <b><a href="https://maksymsurkov.github.io/vika/">Viktoriia Boiko</a></b> — multi-page real estate agent website: my own UI design and frontend.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://maksymsurkov.github.io/deep/"><img src="assets/deep.jpg" alt="DEEP agency landing page"></a>
+      <b><a href="https://maksymsurkov.github.io/deep/">DEEP</a></b> — digital agency landing page from Figma.
     </td>
   </tr>
 </table>
