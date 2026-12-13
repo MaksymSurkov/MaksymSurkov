@@ -37,6 +37,7 @@ I turn Figma designs into responsive websites with custom layouts, scroll animat
 | [CFIG](https://cfigse.com/) | Main website of a Czech financial group — my own visual concept and Astro frontend. Interactive Three.js / WebGL scene choreographed to scroll, scroll-scrubbed video hero with colours per business area, GSAP + Lenis animations and a fallback for devices without WebGL. |
 | [Tronexo](https://tronexo.com/) | Developed the original WordPress site; after the in-house team rebuilt it on Astro, set up Cloudflare / DNS and keep developing the Astro site with the team. |
 | [AM Email Marketing](https://alexmoulart.marketing/) | Frontend and a custom WordPress theme from Figma: scroll animations, an editable case-study builder and Gutenberg blocks. |
+| [Zero ZGC4 Calculator](https://zgc4.zerocalculators.com/) | Product pre-order page from the client's design with their WebAssembly graphing calculator integrated: searchable keyboard shortcuts, filtering, a guided tour and interface animations. The calculator itself was supplied by the client. |
 
 ## 🎨 Live demos
 
