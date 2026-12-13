@@ -105,6 +105,6 @@ I turn Figma designs into responsive websites with custom layouts, scroll animat
 
 ## 📫 Contact
 
-[![Upwork](https://img.shields.io/badge/Upwork-14A800?style=flat&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01f906936cc5eb676d)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maksym-surkov-475491305/)
-[![Email](https://img.shields.io/badge/surkov.webdev@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:surkov.webdev@gmail.com)
+[![Upwork](https://img.shields.io/badge/Upwork-14A800?style=flat-square&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01f906936cc5eb676d)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maksym-surkov-475491305/)
+[![Email](https://img.shields.io/badge/surkov.webdev@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:surkov.webdev@gmail.com)
