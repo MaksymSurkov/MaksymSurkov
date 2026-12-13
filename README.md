@@ -34,7 +34,7 @@ I turn Figma designs into responsive websites with custom layouts, scroll animat
 | Project | What I did |
 | --- | --- |
 | [Viladomy Labská](https://viladomylabska.cz/) | Custom WordPress real estate website from Figma: interactive masterplan, ACF-editable content and my own plugin connecting newsletter sign-ups to Ecomail's API. |
-| [CFIG](https://cfigse.com/) | Main website of a Czech financial group: visual concept and Astro frontend, including a video-based hero with colours per business area and reversible transitions. |
+| [CFIG](https://cfigse.com/) | Main website of a Czech financial group — my own visual concept and Astro frontend. Interactive Three.js / WebGL scene choreographed to scroll, scroll-scrubbed video hero with colours per business area, GSAP + Lenis animations and a fallback for devices without WebGL. |
 | [Tronexo](https://tronexo.com/) | Developed the original WordPress site; after the in-house team rebuilt it on Astro, set up Cloudflare / DNS and keep developing the Astro site with the team. |
 | [AM Email Marketing](https://alexmoulart.marketing/) | Frontend and a custom WordPress theme from Figma: scroll animations, an editable case-study builder and Gutenberg blocks. |
 
@@ -63,13 +63,20 @@ I turn Figma designs into responsive websites with custom layouts, scroll animat
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://maksymsurkov.github.io/stodola/"><img src="assets/stodola.jpg" alt="STODOLA band website"></a>
+      <b><a href="https://maksymsurkov.github.io/stodola/">STODOLA</a></b> — website for a pop-rock band from Pardubice: animated preloader, custom cursor, parallax, scroll reveals and marquee.
+    </td>
+    <td width="50%" valign="top">
       <a href="https://maksymsurkov.github.io/vika/"><img src="https://maksymsurkov.github.io/vika/files/og-image.jpg" alt="Viktoriia Boiko real estate website"></a>
       <b><a href="https://maksymsurkov.github.io/vika/">Viktoriia Boiko</a></b> — multi-page real estate agent website: my own UI design and frontend.
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://maksymsurkov.github.io/deep/"><img src="assets/deep.jpg" alt="DEEP agency landing page"></a>
       <b><a href="https://maksymsurkov.github.io/deep/">DEEP</a></b> — digital agency landing page from Figma.
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
