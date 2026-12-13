@@ -10,18 +10,18 @@ I turn Figma designs into responsive websites with custom layouts, scroll animat
 
 ## 🛠 Tech stack
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat&logo=sass&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
-![ACF](https://img.shields.io/badge/ACF-00E4BC?style=flat&logo=wordpress&logoColor=black)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat&logo=astro&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat&logo=greensock&logoColor=black)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-24292F?style=flat-square&logo=html5&logoColor=E34F26)
+![SCSS](https://img.shields.io/badge/SCSS-24292F?style=flat-square&logo=sass&logoColor=CC6699)
+![JavaScript](https://img.shields.io/badge/JavaScript-24292F?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![PHP](https://img.shields.io/badge/PHP-24292F?style=flat-square&logo=php&logoColor=8993BE)
+![WordPress](https://img.shields.io/badge/WordPress-24292F?style=flat-square&logo=wordpress&logoColor=3D9BE9)
+![ACF](https://img.shields.io/badge/ACF-24292F?style=flat-square)
+![Astro](https://img.shields.io/badge/Astro-24292F?style=flat-square&logo=astro&logoColor=BC52EE)
+![GSAP](https://img.shields.io/badge/GSAP-24292F?style=flat-square&logo=greensock&logoColor=88CE02)
+![Three.js](https://img.shields.io/badge/Three.js-24292F?style=flat-square&logo=threedotjs&logoColor=FFFFFF)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-24292F?style=flat-square&logo=cloudflare&logoColor=F38020)
+![Git](https://img.shields.io/badge/Git-24292F?style=flat-square&logo=git&logoColor=F05032)
+![Figma](https://img.shields.io/badge/Figma-24292F?style=flat-square&logo=figma&logoColor=F24E1E)
 
 - **WordPress:** custom themes from Figma, ACF Flexible Content, Gutenberg blocks, custom plugins
 - **Frontend:** HTML, SCSS, JavaScript, responsive layouts, Gulp / Webpack / Vite
