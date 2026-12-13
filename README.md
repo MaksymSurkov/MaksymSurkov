@@ -52,7 +52,7 @@ I turn Figma designs into responsive websites with custom layouts, scroll animat
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://maksymsurkov.github.io/jadoo/"><img src="https://maksymsurkov.github.io/jadoo/img/cover.webp" alt="Jadoo travel landing page"></a>
+      <a href="https://maksymsurkov.github.io/jadoo/"><img src="assets/jadoo.jpg" alt="Jadoo travel landing page"></a>
       <b><a href="https://maksymsurkov.github.io/jadoo/">Jadoo</a></b> — travel landing page from Figma: slider, pop-ups, form validation and pointer-driven effects.
     </td>
     <td width="50%" valign="top">
