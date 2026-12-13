@@ -13,14 +13,13 @@ I turn Figma designs into responsive websites with custom layouts, scroll animat
 ![HTML5](https://img.shields.io/badge/HTML5-24292F?style=flat-square&logo=html5&logoColor=E34F26)
 ![SCSS](https://img.shields.io/badge/SCSS-24292F?style=flat-square&logo=sass&logoColor=CC6699)
 ![JavaScript](https://img.shields.io/badge/JavaScript-24292F?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![PHP](https://img.shields.io/badge/PHP-24292F?style=flat-square&logo=php&logoColor=8993BE)
-![WordPress](https://img.shields.io/badge/WordPress-24292F?style=flat-square&logo=wordpress&logoColor=3D9BE9)
-![ACF](https://img.shields.io/badge/ACF-24292F?style=flat-square)
+![PHP](https://img.shields.io/badge/PHP-24292F?style=flat-square&logo=php&logoColor=777BB4)
+![WordPress](https://img.shields.io/badge/WordPress-24292F?style=flat-square&logo=wordpress&logoColor=21759B)
 ![Astro](https://img.shields.io/badge/Astro-24292F?style=flat-square&logo=astro&logoColor=BC52EE)
-![GSAP](https://img.shields.io/badge/GSAP-24292F?style=flat-square&logo=greensock&logoColor=88CE02)
+![GSAP](https://img.shields.io/badge/GSAP-24292F?style=flat-square&logo=gsap&logoColor=0AE448)
 ![Three.js](https://img.shields.io/badge/Three.js-24292F?style=flat-square&logo=threedotjs&logoColor=FFFFFF)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-24292F?style=flat-square&logo=cloudflare&logoColor=F38020)
-![Git](https://img.shields.io/badge/Git-24292F?style=flat-square&logo=git&logoColor=F05032)
+![Git](https://img.shields.io/badge/Git-24292F?style=flat-square&logo=git&logoColor=F03C2E)
 ![Figma](https://img.shields.io/badge/Figma-24292F?style=flat-square&logo=figma&logoColor=F24E1E)
 
 - **WordPress:** custom themes from Figma, ACF Flexible Content, Gutenberg blocks, custom plugins
