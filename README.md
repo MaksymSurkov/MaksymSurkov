@@ -1,0 +1,69 @@
+# Hi, I'm Maksym 👋
+
+**Web Developer · Custom WordPress, Astro & Interactive Frontend**
+Pardubice, Czech Republic 🇨🇿
+
+I turn Figma designs into responsive websites with custom layouts, scroll animations and interactive features — as frontend code or as a custom WordPress / Astro site.
+
+- 💼 Web developer in the marketing team of a Czech financial group
+- 🧑‍💻 Freelance client projects on [Upwork](https://www.upwork.com/freelancers/~01f906936cc5eb676d)
+- 🌐 Languages: Ukrainian, Russian, Czech · written English
+
+## 🛠 Tech stack
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat&logo=sass&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
+![ACF](https://img.shields.io/badge/ACF-00E4BC?style=flat&logo=wordpress&logoColor=black)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat&logo=astro&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat&logo=greensock&logoColor=black)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+
+- **WordPress:** custom themes from Figma, ACF Flexible Content, Gutenberg blocks, custom plugins
+- **Frontend:** HTML, SCSS, JavaScript, responsive layouts, Gulp / Webpack / Vite
+- **Motion:** GSAP, Motion, Lenis, Lottie, Web Animations API, SVG animation
+- **Astro, Three.js / WebGL** for performance-focused and interactive sites
+- **Integrations & launch:** REST APIs, forms, Ecomail, Cloudflare / DNS
+
+## ⭐ Selected client work
+
+| Project | What I did |
+| --- | --- |
+| [AM Email Marketing](https://alexmoulart.marketing/) | Frontend and a custom WordPress theme from Figma: scroll animations, an editable case-study builder and Gutenberg blocks. |
+| [Viladomy Labská](https://viladomylabska.cz/) | Custom WordPress real estate website: interactive masterplan, ACF-editable content and my own plugin connecting newsletter sign-ups to Ecomail's API. |
+
+## 🎨 Live demos
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://maksymsurkov.github.io/bedlinen/"><img src="https://maksymsurkov.github.io/bedlinen/files/og-image.jpg" alt="Sleepy Shop"></a>
+      <b><a href="https://maksymsurkov.github.io/bedlinen/">Sleepy Shop</a></b> — animated landing page with falling SVG feathers that react to the cursor, parallax and sliders.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://maksymsurkov.github.io/safari/"><img src="https://maksymsurkov.github.io/safari/files/og-image.jpg" alt="Safari fashion store"></a>
+      <b><a href="https://maksymsurkov.github.io/safari/">Safari</a></b> — multi-page fashion store frontend from Figma with product filters and form validation.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://maksymsurkov.github.io/jadoo/"><img src="https://maksymsurkov.github.io/jadoo/img/cover.webp" alt="Jadoo travel landing page"></a>
+      <b><a href="https://maksymsurkov.github.io/jadoo/">Jadoo</a></b> — travel landing page from Figma: slider, pop-ups, form validation and pointer-driven effects.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://maksymsurkov.github.io/creativethinker/"><img src="https://maksymsurkov.github.io/creativethinker/files/og-image.jpg" alt="Creative Thinker portfolio"></a>
+      <b><a href="https://maksymsurkov.github.io/creativethinker/">Creative Thinker</a></b> — responsive designer portfolio from Figma with pop-ups.
+    </td>
+  </tr>
+</table>
+
+## 📫 Contact
+
+[![Upwork](https://img.shields.io/badge/Upwork-14A800?style=flat&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01f906936cc5eb676d)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maksym-surkov-475491305/)
+[![Email](https://img.shields.io/badge/surkov.webdev@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:surkov.webdev@gmail.com)
