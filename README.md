@@ -5,8 +5,11 @@ Pardubice, Czech Republic 🇨🇿
 
 I turn Figma designs into responsive websites with custom layouts, scroll animations and interactive features — as frontend code or as a custom WordPress / Astro site.
 
-- 🧑‍💻 Available for freelance projects on [Upwork](https://www.upwork.com/freelancers/~01f906936cc5eb676d)
-- 🌐 Languages: Ukrainian, Russian, Czech · written English
+> [!TIP]
+> **🤝 Open to** freelance projects and long-term collaboration with web studios.
+> Let's talk on [Upwork](https://www.upwork.com/freelancers/~01f906936cc5eb676d) or at [surkov.webdev@gmail.com](mailto:surkov.webdev@gmail.com).
+
+🌐 Languages: Ukrainian, Russian, Czech · written English
 
 ## 🛠 Tech stack
 
