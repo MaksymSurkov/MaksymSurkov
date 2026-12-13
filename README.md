@@ -31,13 +31,35 @@ I turn Figma designs into responsive websites with custom layouts, scroll animat
 
 ## ⭐ Selected work
 
-| Project | What I did |
-| --- | --- |
-| [Viladomy Labská](https://viladomylabska.cz/) | Custom WordPress real estate website from Figma: interactive masterplan, ACF-editable content and my own plugin connecting newsletter sign-ups to Ecomail's API. |
-| [CFIG](https://cfigse.com/) | Main website of a Czech financial group — my own visual concept and Astro frontend. Interactive Three.js / WebGL scene choreographed to scroll, scroll-scrubbed video hero with colours per business area, GSAP + Lenis animations and a fallback for devices without WebGL. |
-| [Tronexo](https://tronexo.com/) | Developed the original WordPress site; after the in-house team rebuilt it on Astro, set up Cloudflare / DNS and keep developing the Astro site with the team. |
-| [AM Email Marketing](https://alexmoulart.marketing/) | Frontend and a custom WordPress theme from Figma: scroll animations, an editable case-study builder and Gutenberg blocks. |
-| [Zero ZGC4 Calculator](https://zgc4.zerocalculators.com/) | Product pre-order page from the client's design with their WebAssembly graphing calculator integrated: searchable keyboard shortcuts, filtering, a guided tour and interface animations. The calculator itself was supplied by the client. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://viladomylabska.cz/"><img src="assets/labska.jpg" alt="Viladomy Labská"></a>
+      <b><a href="https://viladomylabska.cz/">Viladomy Labská</a></b> — Custom WordPress real estate website from Figma: interactive masterplan, ACF-editable content and my own plugin connecting newsletter sign-ups to Ecomail's API.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://cfigse.com/"><img src="assets/cfig.jpg" alt="CFIG"></a>
+      <b><a href="https://cfigse.com/">CFIG</a></b> — Main website of a Czech financial group — my own visual concept and Astro frontend. Interactive Three.js / WebGL scene choreographed to scroll, scroll-scrubbed video hero with colours per business area, GSAP + Lenis animations and a fallback for devices without WebGL.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://tronexo.com/"><img src="assets/tronexo.jpg" alt="Tronexo"></a>
+      <b><a href="https://tronexo.com/">Tronexo</a></b> — Developed the original WordPress site; after the in-house team rebuilt it on Astro, set up Cloudflare / DNS and keep developing the Astro site with the team.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://alexmoulart.marketing/"><img src="assets/am.jpg" alt="AM Email Marketing"></a>
+      <b><a href="https://alexmoulart.marketing/">AM Email Marketing</a></b> — Frontend and a custom WordPress theme from Figma: scroll animations, an editable case-study builder and Gutenberg blocks.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://zgc4.zerocalculators.com/"><img src="assets/zero.jpg" alt="Zero ZGC4 Calculator"></a>
+      <b><a href="https://zgc4.zerocalculators.com/">Zero ZGC4 Calculator</a></b> — Product pre-order page from the client's design with their WebAssembly graphing calculator integrated: searchable keyboard shortcuts, filtering, a guided tour and interface animations. The calculator itself was supplied by the client.
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
 
 ## 🎨 Live demos
 
