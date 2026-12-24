@@ -41,7 +41,7 @@ I turn Figma designs into responsive websites with custom layouts, scroll animat
     </td>
     <td width="50%" valign="top">
       <a href="https://cfigse.com/"><img src="assets/cfig.jpg" alt="CFIG"></a>
-      <b><a href="https://cfigse.com/">CFIG</a></b> — Main website of a Czech financial group — my own visual concept and Astro frontend. Interactive Three.js / WebGL scene choreographed to scroll, scroll-scrubbed video hero with colours per business area, GSAP + Lenis animations and a fallback for devices without WebGL.
+      <b><a href="https://cfigse.com/">CFIG</a></b> — Main website of a Czech investment group (CZ/EN). Visual concept created together with the           marketing team; all development is mine: Astro, Sanity CMS, content migration from WordPress, Three.js scenes tied to scroll, video               hero, GSAP + Lenis animations and a fallback for devices without WebGL.
     </td>
   </tr>
   <tr>
