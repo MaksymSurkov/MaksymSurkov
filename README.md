@@ -96,13 +96,6 @@ I turn Figma designs into responsive websites with custom layouts, scroll animat
       <b><a href="https://maksymsurkov.github.io/vika/">Viktoriia Boiko</a></b> — multi-page real estate agent website: my own UI design and frontend.
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://maksymsurkov.github.io/deep/"><img src="assets/deep.jpg" alt="DEEP agency landing page"></a>
-      <b><a href="https://maksymsurkov.github.io/deep/">DEEP</a></b> — digital agency landing page from Figma.
-    </td>
-    <td width="50%" valign="top"></td>
-  </tr>
 </table>
 
 ## 📫 Contact
