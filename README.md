@@ -72,8 +72,8 @@ I turn Figma designs into responsive websites with custom layouts, scroll animat
       <b><a href="https://maksymsurkov.github.io/bedlinen/">Sleepy Shop</a></b> — animated landing page with falling SVG feathers that react to the cursor, parallax and sliders.
     </td>
     <td width="50%" valign="top">
-      <a href="https://maksymsurkov.github.io/safari/"><img src="https://maksymsurkov.github.io/safari/files/og-image.jpg" alt="Safari fashion store"></a>
-      <b><a href="https://maksymsurkov.github.io/safari/">Safari</a></b> — multi-page fashion store frontend from Figma with product filters and form validation.
+      <a href="https://safari-demo-k1h6m1ze.myshopify.com"><img src="assets/safari-shopify.jpg" alt="Safari, a demo fashion store on Shopify"></a>
+      <b><a href="https://safari-demo-k1h6m1ze.myshopify.com">Safari (Shopify)</a></b> — custom theme for a demo fashion store: filters, search suggestions, favorites, cart without page reload. Password on request.
     </td>
   </tr>
   <tr>
